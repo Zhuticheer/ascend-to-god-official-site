@@ -18,3 +18,4 @@ https://zhuticheer.github.io/ascend-to-god-official-site/
 | shot-4.webp | beasts.webp | 450×800 | 103116 |
 | gameplay.mp4 | gameplay.mp4 | 视频 | 2730013 |
 | video-poster.webp | tower.webp | 450×800 | 116194 |
+| qr-1.png | tap-qr.png | 512×512 | 12663 |
